@@ -15,6 +15,7 @@
 | [lesson_8](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) | Сборка и диагностика ПК |
 | [lesson_9](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) | Устройство видеокарты |
 | [lesson_10](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) | BIOS, UEFI, питание и охлаждение ПК |
+| [lesson_11](https://github.com/Resolushh/Hardware-architecture/tree/lesson_11) | Настройки BIOS и UEFI |
 | [practise_work](https://github.com/Resolushh/Hardware-architecture/tree/practise_work) | Самостоятельная работа по архитектуре аппаратных средств |
 
 ## Просмотр работы
