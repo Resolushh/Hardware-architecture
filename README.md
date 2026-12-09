@@ -17,6 +17,8 @@
 | [lesson_10](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) | BIOS, UEFI, питание и охлаждение ПК |
 | [lesson_11](https://github.com/Resolushh/Hardware-architecture/tree/lesson_11) | Настройки BIOS и UEFI |
 | [lesson_12](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) | Системы ввода-вывода и интерфейсы |
+| [lesson_14](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) | Интерфейсы микроконтроллеров |
+| [lesson_15](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) | Сбор телеметрии на микроконтроллере |
 | [practise_work](https://github.com/Resolushh/Hardware-architecture/tree/practise_work) | Самостоятельная работа по архитектуре аппаратных средств |
 
 ## Просмотр работы
