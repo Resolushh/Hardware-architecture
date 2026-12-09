@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "author": "",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": -110,
+      "left": 280,
+      "attrs": {
+        "value": "440"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "a",
+      "top": -65,
+      "left": 380,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullA",
+      "top": 15,
+      "left": 420,
+      "attrs": {
+        "value": "100000"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz",
+      "top": -110,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "state",
+      "top": -120,
+      "left": 640,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "connect",
+      "top": -120,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullB",
+      "top": 10,
+      "left": 650,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 65,
+      "left": 720,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 130,
+      "left": 820,
+      "attrs": {
+        "value": "100000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pot:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "pot:GND",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pot:SIG",
+      "a:1",
+      "green",
+      []
+    ],
+    [
+      "a:2",
+      "uno:A0",
+      "green",
+      []
+    ],
+    [
+      "pullA:1",
+      "a:2",
+      "green",
+      []
+    ],
+    [
+      "pullA:2",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "buzz:1",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "buzz:2",
+      "uno:8",
+      "purple",
+      []
+    ],
+    [
+      "state:1",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "state:3",
+      "uno:3.3V",
+      "red",
+      []
+    ],
+    [
+      "state:2",
+      "connect:1",
+      "blue",
+      []
+    ],
+    [
+      "connect:2",
+      "pullB:1",
+      "blue",
+      []
+    ],
+    [
+      "pullB:2",
+      "uno:3.3V",
+      "red",
+      []
+    ],
+    [
+      "connect:2",
+      "r1:1",
+      "blue",
+      []
+    ],
+    [
+      "r1:2",
+      "r2:1",
+      "green",
+      []
+    ],
+    [
+      "r2:1",
+      "uno:2",
+      "green",
+      []
+    ],
+    [
+      "r2:2",
+      "uno:GND.1",
+      "black",
+      []
+    ]
+  ]
+}

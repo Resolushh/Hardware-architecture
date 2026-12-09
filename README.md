@@ -1,30 +1,77 @@
-# Архитектура аппаратных средств
+# Занятие 15. Сбор телеметрии
 
-В репозитории собраны учебные задания, схемы и конспекты по устройству компьютера. Каждая работа находится в отдельной ветке. В её README описаны тема и материалы занятия.
+Собрал на Arduino Uno термостат и схему с двумя датчиками. Проверил работу в Wokwi и построил графики по CSV.
 
-## Навигация по веткам
+## 1. Термостат
 
-| Ветка | Тема |
+| Что проверял | Как сделал |
 |---|---|
-| [lesson_1](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1) | Устройство персонального компьютера |
-| [lesson_2](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2) | Логические операции и таблицы истинности |
-| [lesson_3](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3) | Построение логических схем |
-| [lesson_4](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4) | Устройство и работа процессора |
-| [lesson_6](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6) | Путь работы виртуальной памяти |
-| [lesson_7](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7) | Накопители HDD и SSD, оперативная память |
-| [lesson_8](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) | Сборка и диагностика ПК |
-| [lesson_9](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) | Устройство видеокарты |
-| [lesson_10](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) | BIOS, UEFI, питание и охлаждение ПК |
-| [lesson_11](https://github.com/Resolushh/Hardware-architecture/tree/lesson_11) | Настройки BIOS и UEFI |
-| [lesson_12](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) | Системы ввода-вывода и интерфейсы |
-| [practise_work](https://github.com/Resolushh/Hardware-architecture/tree/practise_work) | Самостоятельная работа по архитектуре аппаратных средств |
+| Опрос | Читаю A0 каждые 250 мс по `millis()`. Частоты 4 Гц хватает для медленных изменений температуры. |
+| Фильтр | Беру среднее по последним 8 отсчётам. |
+| Калибровка | При 1 В (около 205 отсчётов) считаю температуру равной 0 °C, при 4 В (около 818 отсчётов) получаю 100 °C. |
+| Нагрев | Светодиод и зуммер включаются ниже 40 °C, выключаются выше 45 °C. Между порогами состояние сохраняется. |
+| Отказ | При 0 или 1023 выключаю нагрев и сбрасываю фильтр. |
 
-## Просмотр работы
+Напряжение считаю по формуле `V = средний отсчёт × 5 / 1023`, температуру по формуле `T = (V - 1) × 100 / 3`. Плата хранит восемь отсчётов, остальное уходит в Serial.
 
-Выберите нужную ветку на GitHub или переключитесь на неё локально:
+В [логе Wokwi за 35 с](thermostat/wokwi.csv) время записано в миллисекундах. В `raw` идёт отсчёт АЦП, в `voltage` и `temp_c` напряжение и температура после фильтра. По `heater` видно, включён ли нагрев, а по `sensor_ok` видно, исправен ли вход.
 
-```bash
-git switch lesson_6
+```csv
+time_ms,raw,voltage,temp_c,heater,sensor_ok
+8000,460,2.2483,41.61,1,1
+9250,562,2.3729,45.76,0,1
+13250,440,2.1609,38.70,1,1
+14250,0,0.0000,,0,0
+18500,1023,5.0000,,0,0
 ```
 
-Схемы можно посмотреть прямо в README. Конспекты, задания и исходный код доступны по ссылкам в разделе с материалами.
+При 41,61 °C нагрев ещё работает. Выше 45 °C нагрев выключается. Когда температура падает ниже 40 °C, он включается снова. Для проверки отказа в Wokwi повернул потенциометр в крайние положения. При 0 и 1023 нагрев выключился.
+
+![Термостат](thermostat/wokwi.png)
+
+В [тесте с заданным шумом](thermostat/telemetry.csv) в AVR8js размах после фильтра снизился с 26 до 1,13 отсчёта. СКО снизилось с 8,40 до 0,30.
+
+## 2. Два датчика
+
+| Что проверял | Как сделал |
+|---|---|
+| Опрос | A читаю раз в 500 мс, а B раз в 50 мс. Таймеры независимые. B читаю чаще, чтобы ловить короткие тревоги. |
+| Журнал | При каждом опросе B пишу его состояние и последнее значение A. |
+| Обрыв A | При 0 или 1023 пишу `sensor_a_ok = 0`. Канал B работает дальше. |
+| Залипание B | Зуммер включается при единице. Через 3 с высокого уровня ставлю `b_stuck = 1`. Долгая настоящая тревога даёт тот же признак. |
+
+В [схеме с делителем](two-sensors/circuit.json) стоят 1 кОм последовательно и 100 кОм на землю. При 3,3 В на выходе датчика на D2 получается `3,3 × 100 / 101 ≈ 3,27 В`. При отключённом B подтяжка 4,7 кОм даёт `3,3 × 100 / 105,7 ≈ 3,12 В`. Оба значения выше порога 3 В для 5-вольтового входа Uno.
+
+Для прогона в Wokwi я подключил потенциометры прямо к A0, а вход D2 подключил к переключателю B и подтяжке. Делитель проверил расчётом. Исходная схема термостата с переключателем на A0 лежит [отдельно](thermostat/circuit.json).
+
+```csv
+time_ms,raw_a,voltage_a,alarm_b,sensor_a_ok,b_stuck
+43000,0,0.0000,0,0,0
+49150,408,1.9941,1,1,0
+49200,408,1.9941,1,1,1
+54050,408,1.9941,0,1,0
+```
+
+В [логе Wokwi](two-sensors/wokwi.csv) на 43 с сымитировал отказ A, а на 49,2 с появился признак залипания B при исправном A. Тревога занимала 24,6% записи.
+
+![Два датчика](two-sensors/wokwi.png)
+
+В отдельном [тесте AVR8js](two-sensors/telemetry.csv) тревога занимала 40,1% записи. СКО канала A было 8,15 отсчёта без тревоги и 7,69 при тревоге. Разброс получился примерно одинаковым. В симуляции я задавал сигналы отдельно, а на плате помехи от зуммера могут отличаться.
+
+## Запуск
+
+В Wokwi создай по проекту Uno на каждую задачу и перенеси туда соответствующие `.ino` и `diagram.json`. Чтобы видеть `b_stuck`, добавь `#define TELEMETRY_DIAGNOSTICS` в начало скетча двух датчиков. Для графиков из приложенных CSV нужен Python с `matplotlib`.
+
+```powershell
+python analyze.py --wokwi
+```
+
+Для повторения теста AVR8js нужны Arduino CLI с ядром `arduino:avr`, Node.js и пакет `avr8js`.
+
+```powershell
+arduino-cli compile -b arduino:avr:uno --output-dir build/thermostat thermostat
+arduino-cli compile -b arduino:avr:uno --build-property compiler.cpp.extra_flags=-DTELEMETRY_DIAGNOSTICS --output-dir build/two-sensors two-sensors
+npm install avr8js
+node simulate.cjs build/thermostat/thermostat.ino.hex build/two-sensors/two-sensors.ino.hex
+python analyze.py
+```
