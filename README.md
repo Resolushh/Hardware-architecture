@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 03
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 03
 
 # Классная работа по логическим схемам
 
@@ -8,4 +8,4 @@
 
 ---
 
-[← Логические операции и таблицы истинности](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2)　·　[Построение логических схем →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3)
+[Логические операции и таблицы истинности](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2)　·　[Построение логических схем](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3)
