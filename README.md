@@ -38,6 +38,10 @@
 
 ![Статистика по достоверным отсчётам](arduino-basics/telemetry-stats.png)
 
+## Запуск
+
+В Wokwi создайте проект Arduino Uno, перенесите в него [скетч](arduino-basics/arduino-basics.ino) и [схему](arduino-basics/diagram.json). Откройте Serial Monitor со скоростью 9600 бод.
+
 ---
 
 [← Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14)　·　[Сбор телеметрии на микроконтроллере →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15)
