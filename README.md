@@ -1,4 +1,8 @@
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Самостоятельная работа
+
 # Самостоятельная работа по архитектуре аппаратных средств
+
+[См работа арх.docx](%D0%A1%D0%BC%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B0%D1%80%D1%85.docx)
 
 В документе собраны задания и ответы по основам устройства компьютера, системам счисления и логическим операциям.
 
@@ -21,3 +25,7 @@
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[← Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15)　·　[Билет № 15. Аппаратная диагностика →](https://github.com/Resolushh/Hardware-architecture/tree/ticket_15)
