@@ -1,4 +1,8 @@
-# Занятие 4. Устройство и работа процессора
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 04
+
+# Устройство и работа процессора
+
+[processor.pdf](processor.pdf)
 
 В ветке собраны конспект и учебные материалы о процессоре, его основных узлах и выполнении команд.
 
@@ -23,3 +27,7 @@
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[← Построение логических схем](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3)　·　[Путь работы виртуальной памяти →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6)
