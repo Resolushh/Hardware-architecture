@@ -1,4 +1,8 @@
-# Занятие 14. Интерфейсы микроконтроллеров
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 14
+
+# Интерфейсы микроконтроллеров
+
+[assignment.md](assignment.md)　·　[spi-chain.png](diagrams/spi-chain.png)　·　[spi-independent.png](diagrams/spi-independent.png)
 
 ## 1. Общие понятия
 
@@ -74,3 +78,7 @@ I²C (Inter-Integrated Circuit) разработала Philips для связи
 - Для ЦАП возьму I²C, если напряжение меняется редко. Для быстрого сигнала выберу SPI.
 - Второй контроллер подключу по I²C. Для коротких команд хватит двух общих линий, а контроллеру можно дать свой адрес.
 - Флеш-память подключу по SPI для быстрого чтения и записи. Она будет на одной шине с АЦП, но со своим CS.
+
+---
+
+[← Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)　·　[Arduino с нуля →](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)
