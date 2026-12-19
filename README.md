@@ -114,6 +114,8 @@ Vпос = 4 * 10**9 / 8 = 500 * 10**6 байт/с = 500 Мбайт/с
 
 Чтобы разгрузить процессор, часть работы по передаче данных можно поручить контроллерам ввода-вывода и накопителей. Для этого подходит прямой доступ к памяти. Процессор задаёт параметры, а контроллер переносит данные между устройством и оперативной памятью и сообщает, когда передача закончена. У процессора остаётся больше ресурсов для обработки видео.
 
+Отдельные [практические задания по СВВ](https://github.com/Resolushh/Hardware-architecture/tree/practice_12) требуют решения.
+
 ---
 
-[← Настройки BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_11)　·　[Аппаратная виртуализация →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)
+[← Практика по системам ввода-вывода](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)　·　[Аппаратная виртуализация →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)
