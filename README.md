@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Самостоятельная работа
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Самостоятельная работа
 
 # Самостоятельная работа по архитектуре аппаратных средств
 
@@ -216,4 +216,4 @@ F истинна, если одновременно A и  B равны 1, либ
 
 ---
 
-[← Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15)　·　[Билет № 15. Аппаратная диагностика →](https://github.com/Resolushh/Hardware-architecture/tree/ticket_15)
+[Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15)　·　[Практика по аппаратной диагностике](https://github.com/Resolushh/Hardware-architecture/tree/practice_16)
