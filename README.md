@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 10
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 10
 
 # Практика по BIOS и UEFI
 
@@ -104,4 +104,4 @@
 
 ---
 
-[← Устройство видеокарты](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9)　·　[Питание и охлаждение ПК →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)
+[Устройство видеокарты](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9)　·　[Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)
