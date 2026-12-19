@@ -24,7 +24,6 @@
 ## Дополнительные работы
 
 - [Самостоятельная работа](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
-- [Билет № 15. Аппаратная диагностика](https://github.com/Resolushh/Hardware-architecture/tree/ticket_15)
 - [Практика по аппаратной диагностике](https://github.com/Resolushh/Hardware-architecture/tree/practice_16)
 
 ## Скачать репозиторий
