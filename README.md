@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 08
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 08
 
 # Сборка и диагностика ПК
 
@@ -365,4 +365,4 @@ GPU ставлю в первый слот, чтобы получить все 16
 
 ---
 
-[← Накопители и оперативная память](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7)　·　[Устройство видеокарты →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9)
+[Накопители и оперативная память](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7)　·　[Устройство видеокарты](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9)
