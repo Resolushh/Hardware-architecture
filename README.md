@@ -1,4 +1,8 @@
-# Занятие 1. Устройство персонального компьютера
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 01
+
+# Устройство персонального компьютера
+
+[Electronic_computing_machine.png](Electronic_computing_machine.png)
 
 На схеме [Electronic_computing_machine.png](Electronic_computing_machine.png) показаны основные компоненты настольного ПК и их связь с материнской платой.
 
@@ -22,3 +26,7 @@
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[Логические операции и таблицы истинности →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2)
