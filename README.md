@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 13
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 13
 
 # Аппаратная виртуализация
 
@@ -72,4 +72,4 @@ Hyper-V Requirements:      VM Monitor Mode Extensions: Yes
 
 ---
 
-[← Системы ввода-вывода и интерфейсы](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12)　·　[Интерфейсы микроконтроллеров →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14)
+[Системы ввода-вывода и интерфейсы](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12)　·　[Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14)
