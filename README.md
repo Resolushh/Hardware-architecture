@@ -27,6 +27,10 @@
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
 
+## Состояние работы
+
+Схема и назначение узлов приведены; конкретные модели и характеристики выбранного ПК (например, объём RAM, модель CPU и накопитель) в работе не указаны.
+
 ---
 
 [Логические операции и таблицы истинности →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2)
