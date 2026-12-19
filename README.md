@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 12
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 12
 
 # Системы ввода-вывода и интерфейсы
 
@@ -10,4 +10,4 @@
 
 ---
 
-[← Настройки BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_11)　·　[Домашняя работа по СВВ →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12)
+[Настройки BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_11)　·　[Домашняя работа по СВВ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12)
