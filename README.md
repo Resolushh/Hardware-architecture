@@ -32,6 +32,10 @@
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
 
+## Состояние работы
+
+В первой схеме для формулы с импликацией необходимо перепроверить инверсию результата конъюнкции. Исходная схема сохранена.
+
 ---
 
 [← Классная работа по логическим схемам](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)　·　[Устройство и работа процессора →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4)
