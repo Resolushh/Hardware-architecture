@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "author": "",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": -110,
+      "left": 280,
+      "attrs": {
+        "value": "440"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz",
+      "top": -110,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": -105,
+      "left": 435,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "ledR",
+      "top": -15,
+      "left": 495,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pot:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "pot:GND",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "buzz:1",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "buzz:2",
+      "uno:8",
+      "purple",
+      []
+    ],
+    [
+      "uno:9",
+      "ledR:1",
+      "orange",
+      []
+    ],
+    [
+      "ledR:2",
+      "led:A",
+      "orange",
+      []
+    ],
+    [
+      "led:C",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "pot:SIG",
+      "uno:A0",
+      "green",
+      []
+    ]
+  ]
+}
