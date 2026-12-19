@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 15
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 15
 
 # Сбор телеметрии на микроконтроллере
 
@@ -85,4 +85,4 @@ python analyze.py
 
 ---
 
-[← Arduino с нуля](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)　·　[Самостоятельная работа по архитектуре аппаратных средств →](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
+[Arduino с нуля](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)　·　[Самостоятельная работа по архитектуре аппаратных средств](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
