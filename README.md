@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 14
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 14
 
 # Интерфейсы микроконтроллеров
 
@@ -81,4 +81,4 @@ I²C (Inter-Integrated Circuit) разработала Philips для связи
 
 ---
 
-[← Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)　·　[Arduino с нуля →](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)
+[Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)　·　[Arduino с нуля](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)
