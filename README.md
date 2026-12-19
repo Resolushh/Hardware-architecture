@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 10
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 10
 
 # Питание и охлаждение ПК
 
@@ -87,4 +87,4 @@ TDP показывает, на какой нагрев нужно рассчит
 
 ---
 
-[← Практика по BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_10)　·　[Настройки BIOS и UEFI →](https://github.com/Resolushh/Hardware-architecture/tree/practice_11)
+[Практика по BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_10)　·　[Настройки BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_11)
