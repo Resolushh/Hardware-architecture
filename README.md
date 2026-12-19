@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 04
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 04
 
 # Устройство и работа процессора
 
@@ -30,4 +30,4 @@
 
 ---
 
-[← Построение логических схем](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3)　·　[Путь работы виртуальной памяти →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6)
+[Построение логических схем](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3)　·　[Путь работы виртуальной памяти](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6)
