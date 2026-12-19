@@ -1,6 +1,12 @@
-# Занятие 15. Сбор телеметрии
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 15
+
+# Сбор телеметрии на микроконтроллере
+
+[assignment.html](assignment.html)　·　[thermostat.ino](thermostat/thermostat.ino)　·　[two-sensors.ino](two-sensors/two-sensors.ino)
 
 Собрал на Arduino Uno термостат и схему с двумя датчиками. Проверил работу в Wokwi и построил графики по CSV.
+
+[Практическая работа по пособию «Arduino с нуля»](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)
 
 ## 1. Термостат
 
@@ -75,3 +81,7 @@ npm install avr8js
 node simulate.cjs build/thermostat/thermostat.ino.hex build/two-sensors/two-sensors.ino.hex
 python analyze.py
 ```
+
+---
+
+[← Arduino с нуля](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)　·　[Самостоятельная работа по архитектуре аппаратных средств →](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
