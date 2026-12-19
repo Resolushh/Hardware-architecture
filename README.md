@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 09
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 09
 
 # Устройство видеокарты
 
@@ -117,4 +117,4 @@ GPU выполняет много похожих вычислений парал
 
 ---
 
-[← Сборка и диагностика ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8)　·　[Практика по BIOS и UEFI →](https://github.com/Resolushh/Hardware-architecture/tree/practice_10)
+[Сборка и диагностика ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8)　·　[Практика по BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_10)
