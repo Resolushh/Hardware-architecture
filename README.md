@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 01
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 01
 
 # Устройство персонального компьютера
 
@@ -33,4 +33,4 @@
 
 ---
 
-[Логические операции и таблицы истинности →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2)
+[Логические операции и таблицы истинности](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2)
