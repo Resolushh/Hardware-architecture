@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 03
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 03
 
 # Построение логических схем
 
@@ -38,4 +38,4 @@
 
 ---
 
-[← Классная работа по логическим схемам](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)　·　[Устройство и работа процессора →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4)
+[Классная работа по логическим схемам](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)　·　[Устройство и работа процессора](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4)
