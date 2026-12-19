@@ -98,6 +98,10 @@
 
 ![Порядок после повторного открытия Boot](screenshots/41-usb-reopen.jpg)
 
+## Состояние проверки
+
+Журнал BIOS на выбранной модели недоступен. Просмотр и очистка записей не подтверждены.
+
 ---
 
 [← Устройство видеокарты](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9)　·　[Питание и охлаждение ПК →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)
