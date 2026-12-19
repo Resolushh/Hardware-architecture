@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 02
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 02
 
 # Логические операции и таблицы истинности
 
@@ -72,4 +72,4 @@ python experimental.py
 
 ---
 
-[← Устройство персонального компьютера](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1)　·　[Классная работа по логическим схемам →](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)
+[Устройство персонального компьютера](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1)　·　[Классная работа по логическим схемам](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)
