@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 15
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 15
 
 # Arduino с нуля
 
@@ -44,4 +44,4 @@
 
 ---
 
-[← Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14)　·　[Сбор телеметрии на микроконтроллере →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15)
+[Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14)　·　[Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15)
