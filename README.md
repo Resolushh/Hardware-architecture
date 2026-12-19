@@ -1,32 +1,37 @@
-# Архитектура аппаратных средств
+![Архитектура аппаратных средств](assets/cover.svg)
 
-В репозитории собраны учебные задания, схемы и конспекты по устройству компьютера. Каждая работа находится в отдельной ветке. В её README описаны тема и материалы занятия.
+[Занятия](#занятия)　·　[Дополнительные работы](#дополнительные-работы)
 
-## Навигация по веткам
+## Занятия
 
-| Ветка | Тема |
-|---|---|
-| [lesson_1](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1) | Устройство персонального компьютера |
-| [lesson_2](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2) | Логические операции и таблицы истинности |
-| [lesson_3](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3) | Построение логических схем |
-| [lesson_4](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4) | Устройство и работа процессора |
-| [lesson_6](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6) | Путь работы виртуальной памяти |
-| [lesson_7](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7) | Накопители HDD и SSD, оперативная память |
-| [lesson_8](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) | Сборка и диагностика ПК |
-| [lesson_9](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) | Устройство видеокарты |
-| [lesson_10](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) | BIOS, UEFI, питание и охлаждение ПК |
-| [lesson_11](https://github.com/Resolushh/Hardware-architecture/tree/lesson_11) | Настройки BIOS и UEFI |
-| [lesson_12](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) | Системы ввода-вывода и интерфейсы |
-| [lesson_14](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) | Интерфейсы микроконтроллеров |
-| [lesson_15](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) | Сбор телеметрии на микроконтроллере |
-| [practise_work](https://github.com/Resolushh/Hardware-architecture/tree/practise_work) | Самостоятельная работа по архитектуре аппаратных средств |
+| № | Тема | Материалы |
+| :-: | :--- | :--- |
+| **01** | [Устройство персонального компьютера](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1) · [Electronic_computing_machine.png](https://github.com/Resolushh/Hardware-architecture/blob/lesson_1/Electronic_computing_machine.png) |
+| **02** | [Логические операции и таблицы истинности](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2) · [_logical_operations.pdf](https://github.com/Resolushh/Hardware-architecture/blob/lesson_2/_logical_operations.pdf) |
+| **03** | [Построение логических схем](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_3) · [classwork.drawio.png](https://github.com/Resolushh/Hardware-architecture/blob/practice_3/classwork.drawio.png) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3) · [homework_03.png](https://github.com/Resolushh/Hardware-architecture/blob/lesson_3/homework_03.png) |
+| **04** | [Устройство и работа процессора](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4) · [processor.pdf](https://github.com/Resolushh/Hardware-architecture/blob/lesson_4/processor.pdf) |
+| **06** | [Путь работы виртуальной памяти](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6) · [virtual-memory.png](https://github.com/Resolushh/Hardware-architecture/blob/lesson_6/virtual-memory.png) |
+| **07** | [Накопители и оперативная память](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7) |
+| **08** | [Сборка и диагностика ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) · [homework.md](https://github.com/Resolushh/Hardware-architecture/blob/lesson_8/homework.md) |
+| **09** | [Устройство видеокарты](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) · [homework.md](https://github.com/Resolushh/Hardware-architecture/blob/lesson_9/homework.md) |
+| **10** | [Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_10) · [homework.md](https://github.com/Resolushh/Hardware-architecture/blob/practice_10/homework.md) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) · [homework-psu.md](https://github.com/Resolushh/Hardware-architecture/blob/lesson_10/homework-psu.md) |
+| **11** | [Настройки BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_11) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_11) · [homework.md](https://github.com/Resolushh/Hardware-architecture/blob/practice_11/homework.md) |
+| **12** | [Системы ввода-вывода и интерфейсы](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) · [homework.md](https://github.com/Resolushh/Hardware-architecture/blob/lesson_12/homework.md) |
+| **13** | [Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13) · [homework.md](https://github.com/Resolushh/Hardware-architecture/blob/lesson_13/homework.md) |
+| **14** | [Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) · [spi-chain.png](https://github.com/Resolushh/Hardware-architecture/blob/lesson_14/diagrams/spi-chain.png) |
+| **15** | [Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_15) · [README.md](https://github.com/Resolushh/Hardware-architecture/blob/practice_15/arduino-basics/README.md) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) · [thermostat.ino](https://github.com/Resolushh/Hardware-architecture/blob/lesson_15/thermostat/thermostat.ino) |
 
-## Просмотр работы
+## Дополнительные работы
 
-Выберите нужную ветку на GitHub или переключитесь на неё локально:
+- [Самостоятельная работа](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
+- [Билет № 15. Аппаратная диагностика](https://github.com/Resolushh/Hardware-architecture/tree/ticket_15)
+
+## Скачать репозиторий
 
 ```bash
-git switch lesson_6
+git clone https://github.com/Resolushh/Hardware-architecture.git
+cd Hardware-architecture
+git switch lesson_9
 ```
 
-Схемы можно посмотреть прямо в README. Конспекты, задания и исходный код доступны по ссылкам в разделе с материалами.
+Для просмотра схем, отчётов и материалов можно также открыть нужную ветку прямо на GitHub.

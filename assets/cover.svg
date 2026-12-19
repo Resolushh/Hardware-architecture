@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#14224d"/><stop offset="1" stop-color="#344baf"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.4" fill="#a4bdff" opacity=".42"/></pattern>
+<clipPath id="frame"><rect width="1080" height="288" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1080" height="288" fill="url(#bg)"/>
+<rect x="594" width="486" height="288" fill="url(#grid)"/>
+<g fill="none" stroke="#90afff" stroke-width="2.5"><g transform="translate(858 177) scale(1 1)"><path d="M0 -63H62l60 -33h100"/><circle cx="122" cy="-96" r="5" fill="#ffb38b" stroke="none"/><path d="M0 -43H95l60 -8h100"/><circle cx="155" cy="-51" r="5" fill="#ffb38b" stroke="none"/><path d="M0 30H75l60 30h100"/><circle cx="135" cy="60" r="5" fill="#ffb38b" stroke="none"/><path d="M0 55H109l60 72h100"/><circle cx="169" cy="127" r="5" fill="#ffb38b" stroke="none"/></g><g transform="translate(858 177) scale(-1 1)"><path d="M0 -63H62l60 -33h100"/><circle cx="122" cy="-96" r="5" fill="#ffb38b" stroke="none"/><path d="M0 -43H95l60 -8h100"/><circle cx="155" cy="-51" r="5" fill="#ffb38b" stroke="none"/><path d="M0 30H75l60 30h100"/><circle cx="135" cy="60" r="5" fill="#ffb38b" stroke="none"/><path d="M0 55H109l60 72h100"/><circle cx="169" cy="127" r="5" fill="#ffb38b" stroke="none"/></g></g><g transform="translate(858 184)" stroke-linejoin="round" stroke-width="7">
+<path d="M-142 0L0 71V85L-142 14Z" fill="#f17453" stroke="#f17453"/>
+<path d="M142 0L0 71V85L142 14Z" fill="#c65340" stroke="#c65340"/>
+<path d="M-142 0L0 -71L142 0L0 71Z" fill="#ffb089" stroke="#ffb089"/></g><g transform="translate(858 148)" stroke-linejoin="round" stroke-width="7">
+<path d="M-142 0L0 71V85L-142 14Z" fill="#5674ee" stroke="#5674ee"/>
+<path d="M142 0L0 71V85L142 14Z" fill="#4051cb" stroke="#4051cb"/>
+<path d="M-142 0L0 -71L142 0L0 71Z" fill="#8baaff" stroke="#8baaff"/></g><g transform="translate(858 112)" stroke-linejoin="round" stroke-width="7">
+<path d="M-142 0L0 71V85L-142 14Z" fill="#b3ccff" stroke="#b3ccff"/>
+<path d="M142 0L0 71V85L142 14Z" fill="#829cff" stroke="#829cff"/>
+<path d="M-142 0L0 -71L142 0L0 71Z" fill="#f3f7ff" stroke="#f3f7ff"/></g><g transform="matrix(1 .5 -1 .5 858 112)" stroke="#3455de" fill="white" stroke-width="9">
+<path d="M-27 -34V34M-27 21Q27 21 27 -32" fill="none"/>
+<circle cx="-27" cy="-34" r="11"/><circle cx="-27" cy="34" r="11"/><circle cx="27" cy="-32" r="11" fill="#ffad86"/></g>
+<g font-family="Segoe UI,Arial,sans-serif" fill="white">
+<text x="52" y="106" font-size="43" letter-spacing="-1.7" font-weight="700">Архитектура</text>
+<text x="52" y="166" font-size="43" letter-spacing="-1.7" font-weight="700">аппаратных средств</text>
+<text x="55" y="230" font-size="24" fill="#ccdaff">Практика и домашние задания</text>
+</g></g></svg>
