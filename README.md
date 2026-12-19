@@ -1,4 +1,6 @@
-# Занятие 7. Накопители и оперативная память
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 07
+
+# Накопители и оперативная память
 
 В работе сравниваются жёсткие диски HDD и твердотельные накопители SSD, а также объясняются основные характеристики оперативной памяти.
 
@@ -31,3 +33,7 @@ HDD подходит для недорогого хранения больших
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[← Путь работы виртуальной памяти](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6)　·　[Сборка и диагностика ПК →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8)
