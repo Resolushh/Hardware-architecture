@@ -85,4 +85,4 @@ python analyze.py
 
 ---
 
-[Arduino с нуля](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)　·　[Самостоятельная работа по архитектуре аппаратных средств](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
+[Arduino с нуля](https://github.com/Resolushh/Hardware-architecture/tree/practice_15)　·　[Аппаратная диагностика](https://github.com/Resolushh/Hardware-architecture/tree/practice_16)
