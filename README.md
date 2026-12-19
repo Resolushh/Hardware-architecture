@@ -134,4 +134,4 @@ Secure Boot может помешать загрузке диагностиче�
 
 ---
 
-[← Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)　·　[Системы ввода-вывода и интерфейсы →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12)
+[← Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)　·　[Практика по системам ввода-вывода →](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)
