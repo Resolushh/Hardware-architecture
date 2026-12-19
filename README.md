@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 11
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Практическая работа 11
 
 # Настройки BIOS и UEFI
 
@@ -138,4 +138,4 @@ Secure Boot может помешать загрузке диагностиче�
 
 ---
 
-[← Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)　·　[Практика по системам ввода-вывода →](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)
+[Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)　·　[Практика по системам ввода-вывода](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)
