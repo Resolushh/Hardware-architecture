@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 12
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 12
 
 # Системы ввода-вывода и интерфейсы
 
@@ -118,4 +118,4 @@ Vпос = 4 * 10**9 / 8 = 500 * 10**6 байт/с = 500 Мбайт/с
 
 ---
 
-[← Практика по системам ввода-вывода](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)　·　[Аппаратная виртуализация →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)
+[Практика по системам ввода-вывода](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)　·　[Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13)
