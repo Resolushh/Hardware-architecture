@@ -132,6 +132,10 @@ Secure Boot может помешать загрузке диагностиче�
 
 ![TPM включен после сохранения](screenshots/lesson_11/10-tpm-after-save.jpg)
 
+## Состояние проверки
+
+Симулятор подтвердил большинство параметров, но в задачах 6 и 10 запрос при включении и снятие пароля не удалось проверить. Эти пункты подтверждены частично.
+
 ---
 
 [← Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10)　·　[Практика по системам ввода-вывода →](https://github.com/Resolushh/Hardware-architecture/tree/practice_12)
