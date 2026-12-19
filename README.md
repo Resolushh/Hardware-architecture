@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 07
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 07
 
 # Накопители и оперативная память
 
@@ -36,4 +36,4 @@ HDD подходит для недорогого хранения больших
 
 ---
 
-[← Путь работы виртуальной памяти](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6)　·　[Сборка и диагностика ПК →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8)
+[Путь работы виртуальной памяти](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6)　·　[Сборка и диагностика ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8)
