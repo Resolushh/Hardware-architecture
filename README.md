@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Дополнительная практика
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Дополнительная практика
 
 # Аппаратная диагностика
 
@@ -127,4 +127,4 @@ POST: LED DRAM, ошибка сохраняется
 
 ---
 
-[← Билет № 15](https://github.com/Resolushh/Hardware-architecture/tree/ticket_15)
+[Самостоятельная работа](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
