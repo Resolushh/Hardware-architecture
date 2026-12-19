@@ -20,11 +20,11 @@
 | **13** | [Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/lesson_13/homework.md) |
 | **14** | [Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) · [Схема](https://github.com/Resolushh/Hardware-architecture/blob/lesson_14/diagrams/spi-chain.png) |
 | **15** | [Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_15) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/practice_15/arduino-basics/README.md) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) · [Скетч](https://github.com/Resolushh/Hardware-architecture/blob/lesson_15/thermostat/thermostat.ino) |
+| **16** | [Аппаратная диагностика](https://github.com/Resolushh/Hardware-architecture/tree/practice_16) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_16) · [Симулятор](https://github.com/Resolushh/Hardware-architecture/blob/practice_16/diagnostics-practice/simulator.html) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/practice_16/README.md) |
 
 ## Дополнительные работы
 
 - [Самостоятельная работа](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
-- [Практика по аппаратной диагностике](https://github.com/Resolushh/Hardware-architecture/tree/practice_16)
 
 ## Скачать репозиторий
 
