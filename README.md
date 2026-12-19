@@ -1,4 +1,8 @@
-# Занятие 6. Путь работы виртуальной памяти
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 06
+
+# Путь работы виртуальной памяти
+
+[virtual-memory.png](virtual-memory.png)
 
 ## Для чего нужна виртуальная память
 
@@ -93,3 +97,7 @@
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[← Устройство и работа процессора](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4)　·　[Накопители и оперативная память →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7)
