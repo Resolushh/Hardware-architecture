@@ -1,4 +1,8 @@
-# Занятие 3. Построение логических схем
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 03
+
+# Построение логических схем
+
+[homework_03.png](homework_03.png)
 
 В ветке собраны схемы для классной и домашней работы. В них используются логические элементы И, ИЛИ и НЕ.
 
@@ -27,3 +31,7 @@
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[← Классная работа по логическим схемам](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)　·　[Устройство и работа процессора →](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4)
