@@ -1,4 +1,8 @@
-# Занятие 2. Логические операции и таблицы истинности
+[← Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Домашняя работа 02
+
+# Логические операции и таблицы истинности
+
+[_logical_operations.pdf](_logical_operations.pdf)　·　[experimental.py](experimental.py)
 
 В работе разобраны логические выражения и побитовые операции в Python.
 
@@ -24,3 +28,7 @@ python experimental.py
 ## Навигация
 
 [Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)
+
+---
+
+[← Устройство персонального компьютера](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1)　·　[Классная работа по логическим схемам →](https://github.com/Resolushh/Hardware-architecture/tree/practice_3)
