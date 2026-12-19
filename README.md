@@ -69,6 +69,7 @@ time_ms,raw_a,voltage_a,alarm_b,sensor_a_ok,b_stuck
 В Wokwi создай по проекту Uno на каждую задачу и перенеси туда соответствующие `.ino` и `diagram.json`. Чтобы видеть `b_stuck`, добавь `#define TELEMETRY_DIAGNOSTICS` в начало скетча двух датчиков. Для графиков из приложенных CSV нужен Python с `matplotlib`.
 
 ```powershell
+python -m pip install matplotlib
 python analyze.py --wokwi
 ```
 
