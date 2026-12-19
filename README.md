@@ -2,7 +2,7 @@
 
 # Сбор телеметрии на микроконтроллере
 
-[assignment.html](assignment.html)　·　[thermostat.ino](thermostat/thermostat.ino)　·　[two-sensors.ino](two-sensors/two-sensors.ino)
+[Условие](assignment.html)　·　[Термостат](thermostat/thermostat.ino)　·　[Два датчика](two-sensors/two-sensors.ino)
 
 Собрал на Arduino Uno термостат и схему с двумя датчиками. Проверил работу в Wokwi и построил графики по CSV.
 
