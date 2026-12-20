@@ -1,37 +1,32 @@
-![Архитектура аппаратных средств](assets/cover.svg)
+[Все занятия](https://github.com/Resolushh/Hardware-architecture/tree/main)　 /　 Учебные материалы
 
-[Занятия](#занятия)　·　[Дополнительные работы](#дополнительные-работы)
+# Учебные материалы по архитектуре аппаратных средств
 
-## Занятия
+Методички, презентации и условия заданий преподавателя. Материалы сгруппированы по темам и доступны в исходных форматах.
 
-| № | Тема | Материалы |
-| :-: | :--- | :--- |
-| **01** | [Устройство персонального компьютера](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_1) · [Схема](https://github.com/Resolushh/Hardware-architecture/blob/lesson_1/Electronic_computing_machine.png) |
-| **02** | [Логические операции и таблицы истинности](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_2) · [Таблицы](https://github.com/Resolushh/Hardware-architecture/blob/lesson_2/_logical_operations.pdf) |
-| **03** | [Построение логических схем](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_3) · [Схема](https://github.com/Resolushh/Hardware-architecture/blob/practice_3/classwork.drawio.png) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_3) · [Решение](https://github.com/Resolushh/Hardware-architecture/blob/lesson_3/homework_03.png) |
-| **04** | [Устройство и работа процессора](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_4) · [Конспект](https://github.com/Resolushh/Hardware-architecture/blob/lesson_4/processor.pdf) |
-| **06** | [Путь работы виртуальной памяти](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_6) · [Схема](https://github.com/Resolushh/Hardware-architecture/blob/lesson_6/virtual-memory.png) |
-| **07** | [Накопители и оперативная память](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_7) |
-| **08** | [Сборка и диагностика ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_8) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/lesson_8/homework.md) |
-| **09** | [Устройство видеокарты](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_9) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/lesson_9/homework.md) |
-| **10** | [Питание и охлаждение ПК](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_10) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/practice_10/homework.md) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_10) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/lesson_10/homework-psu.md) |
-| **11** | [Настройки BIOS и UEFI](https://github.com/Resolushh/Hardware-architecture/tree/practice_11) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_11) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/practice_11/homework.md) |
-| **12** | [Системы ввода-вывода и интерфейсы](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) | [Практика (нет решения)](https://github.com/Resolushh/Hardware-architecture/tree/practice_12) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_12) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/lesson_12/homework.md) |
-| **13** | [Аппаратная виртуализация](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_13) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/lesson_13/homework.md) |
-| **14** | [Интерфейсы микроконтроллеров](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) | [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_14) · [Схема](https://github.com/Resolushh/Hardware-architecture/blob/lesson_14/diagrams/spi-chain.png) |
-| **15** | [Сбор телеметрии на микроконтроллере](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_15) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/practice_15/arduino-basics/README.md) · [ДЗ](https://github.com/Resolushh/Hardware-architecture/tree/lesson_15) · [Скетч](https://github.com/Resolushh/Hardware-architecture/blob/lesson_15/thermostat/thermostat.ino) |
-| **16** | [Аппаратная диагностика](https://github.com/Resolushh/Hardware-architecture/tree/practice_16) | [Практика](https://github.com/Resolushh/Hardware-architecture/tree/practice_16) · [Симулятор](https://github.com/Resolushh/Hardware-architecture/blob/practice_16/diagnostics-practice/simulator.html) · [Отчёт](https://github.com/Resolushh/Hardware-architecture/blob/practice_16/README.md) |
+## Каталог
 
-## Дополнительные работы
+| Тема | Теория | Задания |
+| :--- | :--- | :--- |
+| Системы ввода-вывода и интерфейсы | [Презентация](Theory/%D0%92%D0%B2%D0%BE%D0%B4%20%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%20%D0%B8%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B.pptx) | [Практика](Zadachi/i_o.md) · [ДЗ](Dz/i_o.md) |
+| Аппаратная виртуализация | [Методичка](Theory/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.html) · [Презентация](Theory/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pptx) | [ДЗ](Dz/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.md) |
+| Микроконтроллеры и интерфейсы периферии | [Микроконтроллеры](Theory/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B.pptx) · [Интерфейсы](Theory/%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B.ppt) | [ДЗ](Dz/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B%20%D0%B8%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B%20%D0%BF%D0%B5%D1%80%D0%B8%D1%84%D0%B5%D1%80%D0%B8%D0%B8.md) |
+| Arduino и сбор телеметрии | [Arduino с нуля](Theory/10%20%D0%A1%D0%B1%D0%BE%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%B8%20%D0%BD%D0%B0%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B5/%D0%B1%D0%B0%D0%B7%D0%B0%20arduino.html) · [Телеметрия](Theory/10%20%D0%A1%D0%B1%D0%BE%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%B8%20%D0%BD%D0%B0%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B5/%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F.html) | [ДЗ](Dz/%D0%B4%D0%B7%20%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE.html) |
+| Аппаратная диагностика | [Методичка](Theory/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0/%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0.md) | [Практика (симулятор)](Theory/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0/%D0%94%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.html) |
 
-- [Самостоятельная работа](https://github.com/Resolushh/Hardware-architecture/tree/practise_work)
+## Как открыть материалы
 
-## Скачать репозиторий
+- Markdown (.md) можно читать прямо на GitHub.
+- HTML (.html) скачайте и откройте в браузере. Для интерактивного симулятора аппаратной диагностики требуется JavaScript.
+- Презентации (.ppt, .pptx) открываются в PowerPoint или совместимом редакторе.
+
+Чтобы скачать только эту ветку:
 
 ```bash
-git clone https://github.com/Resolushh/Hardware-architecture.git
-cd Hardware-architecture
-git switch lesson_9
+git clone --branch materials --single-branch https://github.com/Resolushh/Hardware-architecture.git
 ```
 
-Для просмотра схем, отчётов и материалов можно также открыть нужную ветку прямо на GitHub.
+## Источник
+
+Материалы предоставлены преподавателем. Сохранены исходные названия и структура каталогов.
+[Репозиторий преподавателя](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv)　·　[Версия материалов](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/commit/c806e88a94e1c3b52c982d13a6ca14ec089f7eba)
